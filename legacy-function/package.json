@@ -1,0 +1,14 @@
+{
+  "name": "legacy-function",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Minimal Netlify function using legacy Lambda-compatible API",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^2.0.0",
+    "@types/aws-lambda": "^8.10.0",
+    "typescript": "^5.0.0"
+  }
+}
